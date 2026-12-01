@@ -9,7 +9,7 @@
 
 提出问题，让 AI 自主研究。上传题目与数据，PaperAgent 自主建模、运行实验、分析结果，并将研究过程与结论写成论文，适用于数学建模、数据分析和研究写作。
 
-[在线体验](https://paperagent.tech/) · [示例论文](example/paper.pdf)
+[在线体验](https://paperagent.songhahaha.com/) · [示例论文](example/paper.pdf)
 
 ## 功能
 
